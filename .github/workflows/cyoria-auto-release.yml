@@ -18,6 +18,9 @@ concurrency:
 
 jobs:
   release:
+    # Fail closed: build-only evidence is not sufficient for a Folia prerelease.
+    # Re-enable only after exact-SHA Paper + Folia functional matrix and artifact integrity gates exist.
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
